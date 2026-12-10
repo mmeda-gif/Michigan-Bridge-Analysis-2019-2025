@@ -1,0 +1,13 @@
+pandas==2.2.3
+numpy==2.3.5
+geopandas==1.2.1
+pyogrio==0.13.0
+shapely==2.2.0
+matplotlib==3.10.8
+pillow==13.0.0
+streamlit==1.68.0
+folium==1.0.0
+streamlit-folium==0.28.1
+altair==6.3.0
+nbconvert==7.17.2
+ipykernel==7.4.0

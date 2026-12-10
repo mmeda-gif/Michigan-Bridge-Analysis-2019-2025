@@ -1,0 +1,105 @@
+{
+  "title": "Michigan Bridge Condition Change Analysis (2019\u20132025)",
+  "author": "Miriam Meda",
+  "institution": "Michigan Technological University",
+  "revision": "2026-12-05",
+  "state_fips": "26",
+  "python_tested": "3.12",
+  "sources": [
+    {
+      "year": 2019,
+      "path": "Data/MI19.txt",
+      "format": "FHWA NBI comma-delimited text",
+      "url": "https://www.fhwa.dot.gov/bridge/nbi/2019/delimited/MI19.txt",
+      "sha256": "17fa4703837bb167e35e933e69c681fe0921fd1d6f58c9ccdea1c22d51598a62",
+      "record_count": 11244,
+      "fields": {
+        "id": "STRUCTURE_NUMBER_008",
+        "condition": [
+          "DECK_COND_058",
+          "SUPERSTRUCTURE_COND_059",
+          "SUBSTRUCTURE_COND_060",
+          "CULVERT_COND_062"
+        ],
+        "year_built": "YEAR_BUILT_027",
+        "traffic": "ADT_029",
+        "traffic_count_year": "YEAR_ADT_030",
+        "coordinates": [
+          "LONG_017",
+          "LAT_016"
+        ]
+      }
+    },
+    {
+      "year": 2025,
+      "path": "Data/MI25.geojson",
+      "format": "FHWA SNBI GeoJSON",
+      "snapshot_date": "2025-06-15",
+      "url": "https://www.fhwa.dot.gov/bridge/nbi/2025/GeoJSON/MI25.geojson",
+      "sha256": "b8a01d6ef487dca3256727211632ea0cef1918b451f0e81ec8e860b81f518409",
+      "record_count": 11397,
+      "fields": {
+        "id": "BID01",
+        "condition": [
+          "BC01",
+          "BC02",
+          "BC03",
+          "BC04"
+        ],
+        "published_class": "BC12",
+        "published_lowest_rating": "BC13",
+        "year_built": "BW01",
+        "traffic": "Features[].BH09",
+        "traffic_count_year": "Features[].BH11",
+        "carried_highway_filter": "BF01 starts with H and BF02 = C",
+        "coordinates": [
+          "BL06",
+          "BL05"
+        ]
+      }
+    }
+  ],
+  "confirmation_sources": [
+    "https://www.fhwa.dot.gov/bridge/nbi/no10/condition19.cfm",
+    "https://www.fhwa.dot.gov/bridge/snbi/snbi_march_2022_publication.pdf",
+    "https://www.fhwa.dot.gov/bridge/snbi/datacrosswalk.cfm",
+    "https://www.fhwa.dot.gov/tpm/faq.cfm"
+  ],
+  "geometry": {
+    "crs": "EPSG:4326",
+    "envelope_west_south_east_north": [
+      -91,
+      41.5,
+      -82,
+      49
+    ],
+    "rejected_policy": "Retain attributes; output null geometry in full spatial layers"
+  },
+  "comparison": {
+    "bridge_key": "Trimmed exact string ID within Michigan",
+    "rating": "Minimum valid code among deck, superstructure, substructure and culvert",
+    "numeric_change": "2025 score minus 2019 score"
+  },
+  "priority": {
+    "high_traffic_exclusive_threshold_vehicles_per_day": 5000,
+    "traffic_inventory": 2025,
+    "rules_documented_in": "CORRECTIONS.md"
+  },
+  "statistics": "outputs/summary.json",
+  "data_dictionary": {
+    "Bridge_ID": "FHWA structure identifier stored as text",
+    "ADT_2019 / ADT_2025": "Cleaned daily vehicle counts by inventory year",
+    "Traffic_Year_2019 / Traffic_Year_2025": "Validated count year attached to traffic estimate",
+    "*_Raw": "Traffic-related values as supplied in source",
+    "Deck / Super / Sub / Culvert": "Applicable component ratings; blanks are unavailable or not applicable",
+    "Rated_Components_*": "Number of valid numeric components used to derive the score",
+    "Unexpected_Component_Codes_*": "Nonblank invalid rating codes other than N",
+    "Condition_*": "Lowest valid component rating, 0 to 9",
+    "Condition_Category_*": "Good, Fair, Poor, or No rating",
+    "*_Change": "2025 minus 2019; blank if either component or overall score is unavailable",
+    "Coordinate_Valid_*": "Passed coordinate checks for the inventory year",
+    "Bridge_Age_2025": "2025 minus the validated 2025 year-built value",
+    "Maintenance_Priority": "Project screening category, documented in CORRECTIONS.md",
+    "High_Traffic_Declining": "Boolean flag for ADT above 5000 and a negative condition change"
+  }
+}

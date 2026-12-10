@@ -1,0 +1,61 @@
+{
+  "inventory_2019": 11244,
+  "inventory_2025": 11397,
+  "matched": 11143,
+  "comparable": 11143,
+  "unmatched": {
+    "2019 only": 101,
+    "2025 only": 254
+  },
+  "invalid_coordinates_2019": 2,
+  "invalid_coordinates_2025": 1,
+  "matched_mappable": 11142,
+  "change": {
+    "Declined": 3606,
+    "Improved": 1061,
+    "Unchanged": 6476,
+    "No comparable rating": 0
+  },
+  "mapped_change": {
+    "Declined": 3606,
+    "Improved": 1061,
+    "Unchanged": 6475,
+    "No comparable rating": 0
+  },
+  "condition_2019_statewide": {
+    "Good": 4304,
+    "Fair": 5723,
+    "Poor": 1217,
+    "No rating": 0
+  },
+  "condition_2019_matched": {
+    "Good": 4296,
+    "Fair": 5675,
+    "Poor": 1172,
+    "No rating": 0
+  },
+  "condition_2025_matched": {
+    "Good": 3610,
+    "Fair": 6311,
+    "Poor": 1222,
+    "No rating": 0
+  },
+  "condition_2025_statewide": {
+    "Good": 3778,
+    "Fair": 6369,
+    "Poor": 1250,
+    "No rating": 0
+  },
+  "priority": {
+    "High": 3803,
+    "Medium": 3681,
+    "Low": 3610,
+    "Needs data review": 49
+  },
+  "valid_traffic_2019_matched": 11055,
+  "valid_traffic_2025_matched": 11061,
+  "valid_age_2025_matched": 11143,
+  "high_traffic_declining": 1179,
+  "fhwa_rating_differences_2025": 0,
+  "fhwa_category_differences_2025": 0
+}
