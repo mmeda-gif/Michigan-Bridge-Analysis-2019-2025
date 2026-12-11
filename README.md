@@ -127,7 +127,7 @@ The notebook imports `bridge_analysis.py` and writes generated files under `outp
 | `outputs/Michigan_Bridge_Conditions_2025_Clean.gpkg` | Matched `bridge_conditions` layer with valid points only |
 | `outputs/*.png` | Three maps and four charts |
 | `outputs/summary.json` and supplemental CSVs | Cohort counts, age and traffic summaries, unmatched bridge IDs and rejected 2025 coordinates |
-| `metadata.json`, | Source hashes, field mappings, decisions and limitations |
+| `metadata.json` | Source hashes, field mappings and data documentation |
 | `verify_project.py`, `verify_dashboard.py` | Export and dashboard verification |
 
 ## Use and interpretation
@@ -135,4 +135,5 @@ The notebook imports `bridge_analysis.py` and writes generated files under `outp
 The screening categories are exploratory academic results. They do not determine safety, closures, inspection requirements or actual maintenance schedules. A bridge’s condition reflects the latest observation available in each inventory, and traffic may come from an earlier count year. Unmatched IDs can reflect inventory or identifier changes as well as real changes in the bridge population.
 
 ## AI Assistance Disclosure
-AI tools were used to assist with coding, troubleshooting and project refinement.
+
+AI tools assisted with coding, debugging, code revision, execution, validation and project documentation.
