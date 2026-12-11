@@ -83,7 +83,7 @@
   "priority": {
     "high_traffic_exclusive_threshold_vehicles_per_day": 5000,
     "traffic_inventory": 2025,
-    "rules_documented_in": "CORRECTIONS.md"
+    "rules_documented_in": "README.md"
   },
   "statistics": "outputs/summary.json",
   "data_dictionary": {
