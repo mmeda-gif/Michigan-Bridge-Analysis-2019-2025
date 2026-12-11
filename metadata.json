@@ -99,7 +99,7 @@
     "*_Change": "2025 minus 2019; blank if either component or overall score is unavailable",
     "Coordinate_Valid_*": "Passed coordinate checks for the inventory year",
     "Bridge_Age_2025": "2025 minus the validated 2025 year-built value",
-    "Maintenance_Priority": "Project screening category, documented in CORRECTIONS.md",
+    "Maintenance_Priority": "Project screening category, documented in README.md",
     "High_Traffic_Declining": "Boolean flag for ADT above 5000 and a negative condition change"
   }
 }
