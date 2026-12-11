@@ -4,7 +4,7 @@
 
 On December 5, 2026, the two included input files were independently downloaded from the FHWA URLs listed in `metadata.json`. Both downloaded copies matched their corresponding ZIP inputs byte for byte by SHA-256. The row counts match FHWA’s Michigan download listings. The 2019 statewide condition counts agree with FHWA’s published all-highway-system counts. The 2025 computed score and class agree with published BC13 and BC12 for every row. [FHWA 2019 condition table](https://www.fhwa.dot.gov/bridge/nbi/no10/condition19.cfm) · [FHWA 2025 downloads](https://www.fhwa.dot.gov/bridge/nbi/nbi_data_2025.cfm)
 
-## What changed
+## What changed?
 
 | Area | Correction |
 | --- | --- |
