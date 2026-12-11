@@ -1,8 +1,15 @@
 # Michigan Bridge Condition Change Analysis (2019–2025)
 
-**Miriam Meda · Michigan Technological University · Python for Modern GIS **
+**Miriam Meda · Michigan Technological University**
 
-This project compares the condition of Michigan highway bridges in two FHWA National Bridge Inventory (NBI) snapshots. It identifies changes in the lowest applicable component rating, explores age and traffic by condition, and applies a preliminary maintenance screening rule.
+This project uses Python and GIS to analyze changes in Michigan bridge conditions between 2019 and 2025 using FHWA National Bridge Inventory (NBI) data. It also examines bridge age, traffic volume and potential maintenance priorities.
+
+## Interactive Dashboard
+
+Explore bridge condition changes, geographic patterns, traffic volume and maintenance priorities using the interactive dashboard.
+
+[Launch Interactive Dashboard](https://michigan-bridge-analysis-2019-2025.streamlit.app/)
+
 
 ## Results
 
