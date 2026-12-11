@@ -41,7 +41,7 @@ The 5,000 vehicles/day threshold follows the boundary used in the original dashb
 
 ## AI assistance disclosure
 
-ChatGPT assisted in auditing the original project, checking FHWA documentation and downloaded input files, restructuring the Python and notebook workflow, revising the existing dashboard, building tests, and drafting the documentation. Counts, figures and tables were generated from the included FHWA records by the executed code. Miriam Meda is the original project author.
+AI tools were used to assist with coding, troubleshooting and project refinement.
 
 ## Expanded academic notebook
 The notebook now exposes the analysis in 44 cells and was executed successfully in a standard Python kernel. The original corrected summary.json was reproduced exactly. Dashboard code and maintenance screening rules were retained. Live dashboard browser behavior was not retested in this revision.
